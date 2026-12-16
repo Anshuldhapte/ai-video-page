@@ -1,16 +1,32 @@
-# AI Video Page
+# Side Quest: AI video page
 
-A social page that makes its own short videos: one topic in, one finished vertical video out.
+One topic in, one finished vertical video out, for [@find.sidequest](https://www.instagram.com/find.sidequest/).
 
-**Status:** just started. The pipeline is not built yet.
+**Niche:** one tiny real-life side quest per video, for people in their 20s who like loud socks and hate boring days.
 
-## Planned pipeline
+## Run it
 
-1. **Script:** turn a topic into a short script with a hook, one idea and a payoff.
-2. **Voice:** read the script aloud with text-to-speech.
-3. **Visuals:** build 1080x1920 scenes to match the script.
-4. **Captions:** burn in large captions timed to the voice.
+Needs Node 22+ and internet. ffmpeg installs with the project.
 
-Finished videos will be saved in `output/`.
+```
+npm install
+npm run make -- "wear your loudest socks"
+```
 
-API keys belong in `.env`, which git ignores.
+The video is saved to `output/wear-your-loudest-socks.mp4` (1080x1920, 30 fps).
+
+## How it works
+
+| Step | File | What it does |
+| --- | --- | --- |
+| Script | `lib/script.mjs` | Reuses `scripts/<topic>.json` if it exists. For a new topic, an AI model writes 7 scenes: hook, problem, quest, payoff, call to action |
+| Voice | `lib/voice.mjs` | Free Microsoft Edge voice, Indian English |
+| Music | `lib/music.mjs` | An original beat made in code, quiet under the voice |
+| Visuals | `lib/visuals.mjs` | Draws every frame: headline, animated sock, quest progress bar |
+| Captions | `lib/visuals.mjs` | Big word-by-word captions, timed from each line's voice length |
+
+The script for the sample video was written with Claude Code and saved in `scripts/`.
+
+## Keys
+
+None are needed for the sample. For new topics, put a free `GEMINI_API_KEY` in `.env` (see `.env.example`). Without one, the script step tries a free public model, which may be unavailable. `.env` is ignored by git.

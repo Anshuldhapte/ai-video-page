@@ -1,0 +1,9 @@
+{"scenes":[
+{"say":"Your outfit is boring. And your socks know it.","big":"BORING OUTFIT?","pattern":"plain"},
+{"say":"You spent twenty minutes picking a shirt, then grabbed plain black socks.","big":"20 MIN ON A SHIRT","pattern":"plain"},
+{"say":"So here is today's side quest.","big":"SIDE QUEST UNLOCKED","pattern":"flames"},
+{"say":"Wear your loudest socks to the most serious place you go today.","big":"WEAR THE LOUD ONES","pattern":"berries"},
+{"say":"Sit down. Cross your legs. Wait for someone to notice.","big":"WAIT FOR IT...","pattern":"checks"},
+{"say":"Quest complete. Your boring day just got a plot.","big":"QUEST COMPLETE","pattern":"stars"},
+{"say":"Not everything needs a reason. Follow Side Quest for your next one.","big":"@FIND.SIDEQUEST","pattern":"flames"}
+]}
