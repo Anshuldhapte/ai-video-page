@@ -23,11 +23,15 @@ The video is saved to `output/wear-your-loudest-socks.mp4` (1080x1920, 30 fps).
 
 | Step | File | What it does |
 | --- | --- | --- |
-| Script | `lib/script.mjs` | Reuses `scripts/<topic>.json` if it exists. For a new topic, an AI model writes 7 scenes: hook, problem, quest, payoff, call to action |
-| Voice | `lib/voice.mjs` | Free Microsoft Edge voice, Indian English |
-| Music | `lib/music.mjs` | An original beat made in code, quiet under the voice |
-| Visuals | `lib/visuals.mjs` | Draws every frame: headline, animated sock, quest progress bar |
-| Captions | `lib/visuals.mjs` | Big word-by-word captions, timed from each line's voice length |
+| Script | `lib/script.mjs` | Reuses `scripts/<topic>.json` if it exists. For a new topic, an AI model writes 8 scenes and picks footage for each: hook, problem, quest, payoff, call to action |
+| Voice | `lib/voice.mjs` | Free Microsoft Edge neural voice, with the exact time of every word |
+| Music and sound | `lib/music.mjs` | Original lo-fi track, whooshes and footsteps made in code. The music dips when the voice speaks |
+| Footage | `lib/footage.mjs` | Downloads real clips from Pexels, cuts them to the words and gives them one colour grade |
+| Captions | `lib/captions.mjs` | Word-by-word captions synced to the voice |
+
+## Footage credit
+
+Clips are from [Pexels](https://www.pexels.com/license/), listed by id in `clips.json`. The people in them are stock models and do not endorse Side Quest.
 
 The script for the sample video was written with Claude Code and saved in `scripts/`.
 

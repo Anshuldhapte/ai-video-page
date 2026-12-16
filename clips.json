@@ -1,0 +1,16 @@
+{
+ "shirt_toss": {"id":8346821,"start":7.8,"about":"man throws a pile of folded clothes in the air"},
+ "choosing": {"id":8346468,"start":24,"about":"man choosing clothes from a rack"},
+ "white_socks": {"id":7198955,"start":1,"about":"pulling on plain white socks on a sofa"},
+ "red_socks_walk": {"id":40839134,"start":0.2,"zoom":1.35,"about":"looking down at black suit and shoes walking, red sock flashes"},
+ "loud_socks": {"id":13322577,"start":1,"about":"close-up of bright striped and patterned socks"},
+ "pink_socks": {"id":38073512,"start":6,"about":"hot pink socks and chunky sneakers, purple light"},
+ "meeting": {"id":7490508,"start":0.3,"about":"colleagues in a serious office discussion"},
+ "smiles": {"id":34292213,"start":2.6,"about":"two friends laughing in an office"},
+ "cheer": {"id":7165664,"start":7.2,"about":"office team throws arms up and cheers"},
+ "feet_wall": {"id":9640152,"start":1.5,"about":"two people with bright patterned socks, feet up on a wall"},
+ "rainbow_socks": {"id":8921948,"start":4.5,"about":"rainbow-striped socks in the sun"},
+ "slides": {"id":9732425,"start":2,"about":"striped socks and slides in sunlight"},
+ "mirror_dance": {"id":6491815,"start":5,"about":"dancing feet in tube socks by a mirror"},
+ "street_dance": {"id":18156296,"start":0.5,"about":"friends dancing on a city street"}
+}
