@@ -1,0 +1,39 @@
+{
+  "scenes": [
+    {
+      "say": "Your day is on autopilot. Let's break it.",
+      "big": "ON AUTOPILOT?",
+      "pattern": "plain"
+    },
+    {
+      "say": "Wake up. Scroll. Work. Scroll. Sleep. Repeat.",
+      "big": "SAME DAY AGAIN",
+      "pattern": "plain"
+    },
+    {
+      "say": "So here is today's side quest.",
+      "big": "SIDE QUEST UNLOCKED",
+      "pattern": "flames"
+    },
+    {
+      "say": "Take a new route home.",
+      "big": "YOUR QUEST",
+      "pattern": "berries"
+    },
+    {
+      "say": "Yes, today. No, you don't need a reason.",
+      "big": "NO EXCUSES",
+      "pattern": "checks"
+    },
+    {
+      "say": "Quest complete. Your boring day just got a plot.",
+      "big": "QUEST COMPLETE",
+      "pattern": "stars"
+    },
+    {
+      "say": "Not everything needs a reason. Follow Side Quest for your next one.",
+      "big": "@FIND.SIDEQUEST",
+      "pattern": "flames"
+    }
+  ]
+}
