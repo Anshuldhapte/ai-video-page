@@ -1,0 +1,33 @@
+name: Daily side quest video
+on:
+  schedule:
+    - cron: "30 3 * * *" # 9:00 AM India time
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: Topic (blank = today's line from topics.txt)
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - name: Make the video
+        env:
+          TOPIC: ${{ inputs.topic }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          n=$(grep -c . topics.txt)
+          [ -n "$TOPIC" ] || TOPIC=$(sed -n "$(( $(date +%s) / 86400 % n + 1 ))p" topics.txt)
+          npm run make -- "$TOPIC"
+      - name: Save it to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output scripts
+          git diff --cached --quiet || { git commit -m "Daily side quest video"; git pull --rebase; git push; }

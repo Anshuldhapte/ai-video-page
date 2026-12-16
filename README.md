@@ -15,6 +15,10 @@ npm run make -- "wear your loudest socks"
 
 The video is saved to `output/wear-your-loudest-socks.mp4` (1080x1920, 30 fps).
 
+## Daily schedule
+
+`.github/workflows/daily.yml` runs every day at 9:00 AM India time. It takes the next topic from `topics.txt`, makes the video and commits it to `output/`. It can also be started by hand from the Actions tab. Posting to Instagram is done by hand.
+
 ## How it works
 
 | Step | File | What it does |
@@ -29,4 +33,4 @@ The script for the sample video was written with Claude Code and saved in `scrip
 
 ## Keys
 
-None are needed for the sample. For new topics, put a free `GEMINI_API_KEY` in `.env` (see `.env.example`). Without one, the script step tries a free public model, which may be unavailable. `.env` is ignored by git.
+None are needed. With a free `GEMINI_API_KEY` in `.env` (see `.env.example`), an AI model writes each new script. Without one, the pipeline tries a free public model, then falls back to a built-in story template, so the command still makes a video. `.env` is ignored by git.
