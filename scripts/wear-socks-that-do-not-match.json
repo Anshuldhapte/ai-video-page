@@ -1,0 +1,54 @@
+{
+  "scenes": [
+    {
+      "say": "Your day is on autopilot.",
+      "clips": [
+        "white_socks"
+      ]
+    },
+    {
+      "say": "Wake up. Scroll. Work. Scroll. Repeat.",
+      "clips": [
+        "choosing",
+        "meeting"
+      ]
+    },
+    {
+      "say": "So, here's today's side quest.",
+      "clips": [
+        "red_socks_walk"
+      ]
+    },
+    {
+      "say": "Wear socks that do not match.",
+      "clips": [
+        "street_dance"
+      ]
+    },
+    {
+      "say": "Yes, today. No, you don't need a reason.",
+      "clips": [
+        "pink_socks"
+      ]
+    },
+    {
+      "say": "Worst case, you get a story.",
+      "clips": [
+        "smiles"
+      ]
+    },
+    {
+      "say": "Quest complete.",
+      "clips": [
+        "cheer"
+      ]
+    },
+    {
+      "say": "Not everything needs a reason. Follow Side Quest for the next one.",
+      "clips": [
+        "feet_wall",
+        "rainbow_socks"
+      ]
+    }
+  ]
+}
