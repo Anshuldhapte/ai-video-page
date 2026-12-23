@@ -1,0 +1,60 @@
+{
+  "scenes": [
+    {
+      "say": "Ask your chai guy, no sweat.",
+      "clips": [
+        "meeting",
+        "choosing"
+      ]
+    },
+    {
+      "say": "You order chai daily but clueless.",
+      "clips": [
+        "street_dance",
+        "feet_wall"
+      ]
+    },
+    {
+      "say": "Quest: learn his name.",
+      "clips": [
+        "white_socks",
+        "red_socks_walk"
+      ]
+    },
+    {
+      "say": "Just smile, say \"What's your name\".",
+      "clips": [
+        "smiles",
+        "mirror_dance"
+      ]
+    },
+    {
+      "say": "Nod, repeat, get the giggle.",
+      "clips": [
+        "loud_socks",
+        "pink_socks"
+      ]
+    },
+    {
+      "say": "He grins, writes it on your cup.",
+      "clips": [
+        "cheer",
+        "rainbow_socks"
+      ]
+    },
+    {
+      "say": "Quest complete, you know his name.",
+      "clips": [
+        "shirt_toss",
+        "slides"
+      ]
+    },
+    {
+      "say": "Follow Side Quest for more.",
+      "clips": [
+        "rainbow_socks",
+        "street_dance"
+      ]
+    }
+  ]
+}
